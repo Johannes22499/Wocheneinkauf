@@ -1,6 +1,6 @@
-Angebote-Scrape 2026-11-29 (2026-KW48)
+Angebote-Scrape 2026-12-04 (2026-KW49)
 
-aldi       status=teilweise    items=  6  source=https://www.aldi-nord.de/angebote.html
+aldi       status=teilweise    items=  7  source=https://www.aldi-nord.de/angebote.html
 lidl       status=fehlt        items=  0  source=https://www.lidl.de/c/online-prospekte/s10005610
 penny      status=fehlt        items=  0  source=https://www.penny.de/angebote
 netto      status=fehlt        items=  0  source=https://www.netto-online.de/
@@ -11,4 +11,4 @@ edeka      status=fehlt        items=  0  source=https://www.edeka.de/eh/marktan
 ok: kaufland
 teilweise: aldi
 fehlt: lidl, penny, netto, rewe, edeka
-gesamt gematchte Artikel: 25
+gesamt gematchte Artikel: 26

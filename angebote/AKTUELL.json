@@ -1,6 +1,6 @@
 {
-  "kw": "2026-KW48",
-  "stand": "2026-11-29",
+  "kw": "2026-KW49",
+  "stand": "2026-12-04",
   "ort": "Münster (48145)",
   "hinweis": "pk = Packungsgröße in der Einheit der Zutat aus dem Planer (g, ml, Stk, Zehe, Bund). Nur Angebote, die zu Planer-Zutaten passen. Automatisch erzeugt (scraper/main.py), ohne LLM. Fehlende Märkte (lidl, penny, netto, rewe, edeka) nutzen Schätzpreise.",
   "stores": {
@@ -40,6 +40,12 @@
           "price": 1.79,
           "pk": 270.0,
           "label": "270-g-Packung"
+        },
+        "gurke": {
+          "product": "Gurke",
+          "price": 0.55,
+          "pk": 1.0,
+          "label": "Stück"
         },
         "spinat": {
           "product": "IGLO Rahm-Spinat",
@@ -115,8 +121,8 @@
           "label": "2-kg-Sack"
         },
         "salat": {
-          "product": "Dtsch. Kopfsalat",
-          "price": 1.59,
+          "product": "Span. Eisbergsalat",
+          "price": 0.79,
           "pk": 1.0,
           "label": "Stück"
         },
