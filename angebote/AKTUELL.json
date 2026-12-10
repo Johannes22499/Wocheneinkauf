@@ -1,6 +1,6 @@
 {
-  "kw": "2026-KW49",
-  "stand": "2026-12-06",
+  "kw": "2026-KW50",
+  "stand": "2026-12-10",
   "ort": "Münster (48145)",
   "hinweis": "pk = Packungsgröße in der Einheit der Zutat aus dem Planer (g, ml, Stk, Zehe, Bund). Nur Angebote, die zu Planer-Zutaten passen. Automatisch erzeugt (scraper/main.py), ohne LLM. Fehlende Märkte (lidl, penny, netto, rewe, edeka) nutzen Schätzpreise.",
   "stores": {
@@ -146,7 +146,7 @@
       "items": {
         "butter": {
           "product": "LANDLIEBE Butter oder Die Streichzarte",
-          "price": 1.29,
+          "price": 0.99,
           "pk": 250.0,
           "label": "250-g-Packg."
         },
@@ -239,6 +239,18 @@
           "price": 1.99,
           "pk": 160.0,
           "label": "115 - 185- oder 2 x 80-g-Dose"
+        },
+        "erbsen": {
+          "product": "BONDUELLE Goldmais oder Erbsen & Möhrchen",
+          "price": 6.99,
+          "pk": 200.0,
+          "label": "9 x 150 - 200-g-Dose"
+        },
+        "karotten": {
+          "product": "Dtsch. Möhren",
+          "price": 1.11,
+          "pk": 2000.0,
+          "label": "2-kg-Beutel"
         }
       }
     },
