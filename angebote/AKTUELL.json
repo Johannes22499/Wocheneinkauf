@@ -1,118 +1,76 @@
 {
   "kw": "2026-KW50",
-  "stand": "2026-12-10",
+  "stand": "2026-12-13",
   "ort": "Münster (48145)",
   "hinweis": "pk = Packungsgröße in der Einheit der Zutat aus dem Planer (g, ml, Stk, Zehe, Bund). Nur Angebote, die zu Planer-Zutaten passen. Automatisch erzeugt (scraper/main.py), ohne LLM. Fehlende Märkte (lidl, penny, netto, rewe, edeka) nutzen Schätzpreise.",
   "stores": {
     "aldi": {
       "name": "Aldi Nord",
-      "validFrom": "2026-12-06",
-      "validTo": "2026-12-16",
+      "validFrom": "2026-12-13",
+      "validTo": "2026-12-23",
       "status": "ok",
       "source": "https://www.aldi-nord.de/angebote.html",
       "items": {
-        "lauch": {
-          "product": "Porree",
-          "price": 0.49,
-          "pk": 1.0,
-          "label": "Stück"
-        },
-        "mozzarella": {
-          "product": "CUCINA Mozzarella XXL",
-          "price": 1.49,
-          "pk": 450.0,
-          "label": "450-g-Beutel"
-        },
-        "avocado": {
-          "product": "Avocado",
-          "price": 0.88,
-          "pk": 1.0,
-          "label": "Stück"
-        },
-        "gurke": {
-          "product": "BIO Gurke",
-          "price": 0.79,
-          "pk": 1.0,
-          "label": "Stück"
+        "kartoffeln": {
+          "product": "Speisekartoffeln",
+          "price": 2.99,
+          "pk": 5000.0,
+          "label": "5-kg-Netz"
         },
         "butter": {
-          "product": "WEIHENSTEPHAN Butter",
-          "price": 0.99,
+          "product": "MEGGLE Feine Butter",
+          "price": 1.39,
           "pk": 250.0,
           "label": "250-g-Packung"
         },
-        "reis": {
-          "product": "BON-RI Basmati-Reis XXL",
-          "price": 4.49,
-          "pk": 2000.0,
-          "label": "2-kg-Packung"
-        },
-        "spaghetti": {
-          "product": "CUCINA Spaghetti XXL",
-          "price": 0.99,
-          "pk": 1000.0,
-          "label": "1-kg-Packung"
-        },
-        "gouda": {
-          "product": "MILSANI Gouda XXL",
-          "price": 2.79,
-          "pk": 600.0,
-          "label": "600-g-Packung"
-        },
-        "zwiebeln": {
-          "product": "Zwiebeln rot",
-          "price": 0.99,
-          "pk": 1000.0,
-          "label": "1-kg-Netz"
-        },
-        "champignons": {
-          "product": "Feine Champignons weiß",
-          "price": 1.39,
-          "pk": 250.0,
-          "label": "250-g-Schale"
+        "haehnchen": {
+          "product": "Hähnchenbrustfilet-Teilstücke XXL",
+          "price": 11.79,
+          "pk": 1500.0,
+          "label": "1,5-kg-Packung"
         },
         "penne": {
-          "product": "CUCINA Penne XXL",
-          "price": 0.99,
+          "product": "BARILLA Penne Rigate No. 73",
+          "price": 1.39,
           "pk": 1000.0,
           "label": "1-kg-Packung"
         },
-        "schwein": {
-          "product": "JACK’S FARM Schweineschnitzel Wiener Art XXL",
-          "price": 3.49,
+        "spaghetti": {
+          "product": "BARILLA Spaghetti No. 5",
+          "price": 1.39,
+          "pk": 1000.0,
+          "label": "1-kg-Packung"
+        },
+        "hack": {
+          "product": "Gemischtes Hackfleisch XXL",
+          "price": 4.99,
+          "pk": 1000.0,
+          "label": "1-kg-Packung"
+        },
+        "champignons": {
+          "product": "ALL SEASONS Champignons",
+          "price": 1.79,
+          "pk": 600.0,
+          "label": "3x200-g-Dose"
+        },
+        "sahne": {
+          "product": "MILSANI Schlagsahne",
+          "price": 1.99,
           "pk": 500.0,
-          "label": "500-g-Packung"
+          "label": "500-ml-Flasche"
         },
-        "kartoffeln": {
-          "product": "Speisekartoffeln La Vie",
-          "price": 1.49,
-          "pk": 1500.0,
-          "label": "1,5-kg-Netz"
-        },
-        "bruehe": {
-          "product": "BIO Gemüsebrühe",
-          "price": 2.49,
-          "pk": 290.0,
-          "label": "290-g-Glas"
-        },
-        "thunfisch": {
-          "product": "WAGNER Steinofenpizza Thunfisch",
-          "price": 1.66,
-          "pk": 360.0,
-          "label": "360-g-Packung"
-        },
-        "rinderhack": {
-          "product": "Rinderhackfleisch XXL",
-          "price": 6.99,
-          "pk": 800.0,
-          "label": "800-g-Packung"
+        "spinat": {
+          "product": "BIO Spinat",
+          "price": 1.11,
+          "pk": 125.0,
+          "label": "125-g-Packung"
         }
       }
     },
     "lidl": {
       "name": "Lidl",
-      "validFrom": "2026-12-07",
-      "validTo": "2026-12-12",
+      "validFrom": "2026-12-14",
+      "validTo": "2026-12-19",
       "status": "fehlt",
       "source": "https://www.lidl.de/c/online-prospekte/s10005610",
       "items": {},
@@ -121,8 +79,8 @@
     },
     "penny": {
       "name": "Penny",
-      "validFrom": "2026-12-07",
-      "validTo": "2026-12-12",
+      "validFrom": "2026-12-14",
+      "validTo": "2026-12-19",
       "status": "fehlt",
       "source": "https://www.penny.de/angebote",
       "items": {},
@@ -130,8 +88,8 @@
     },
     "netto": {
       "name": "Netto",
-      "validFrom": "2026-12-07",
-      "validTo": "2026-12-12",
+      "validFrom": "2026-12-14",
+      "validTo": "2026-12-19",
       "status": "fehlt",
       "source": "https://www.netto-online.de/",
       "items": {},
@@ -139,125 +97,113 @@
     },
     "kaufland": {
       "name": "Kaufland",
-      "validFrom": "2026-12-07",
-      "validTo": "2026-12-12",
+      "validFrom": "2026-12-14",
+      "validTo": "2026-12-19",
       "status": "ok",
       "source": "https://filiale.kaufland.de/angebote/uebersicht.html",
       "items": {
-        "butter": {
-          "product": "LANDLIEBE Butter oder Die Streichzarte",
-          "price": 0.99,
-          "pk": 250.0,
-          "label": "250-g-Packg."
-        },
-        "zwiebeln": {
-          "product": "Dtsch./niederl. Zwiebeln, rot",
-          "price": 1.29,
-          "pk": 1000.0,
-          "label": "1-kg-Packg."
-        },
-        "spinat": {
-          "product": "Ital. Blattspinat",
-          "price": 1.99,
-          "pk": 500.0,
-          "label": "500-g-Packg."
-        },
-        "avocado": {
-          "product": "Kolumb. Avocado, lose",
-          "price": 0.99,
-          "pk": 1.0,
-          "label": "Stück"
-        },
-        "feta": {
-          "product": "PATROS Original Feta od. Hirtenkäse",
-          "price": 1.99,
-          "pk": 180.0,
-          "label": "150 - 180-g-Packg."
-        },
         "salat": {
-          "product": "Ital./dtsch. Kopfsalat oder Endiviensalat, lose",
-          "price": 1.29,
+          "product": "Dtsch./belg. Kopfsalat",
+          "price": 1.49,
           "pk": 1.0,
           "label": "Stück"
         },
         "kartoffeln": {
-          "product": "Dtsch. Speisekartoffeln",
-          "price": 2.99,
-          "pk": 2500.0,
-          "label": "2,5-kg-Sack"
+          "product": "Dtsch. Speisekartoffeln XXL",
+          "price": 5.99,
+          "pk": 7500.0,
+          "label": "7,5-kg-Sack"
+        },
+        "zwiebeln": {
+          "product": "K-BIO ORGANIC Bioland dtsch. Zwiebeln",
+          "price": 1.99,
+          "pk": 1000.0,
+          "label": "1-kg-Netz"
         },
         "rinderhack": {
-          "product": "K-BIO Bioland Rinderhackfleisch",
-          "price": 5.59,
-          "pk": 400.0,
-          "label": "400-g-Packg."
+          "product": "K-PURLAND WERTSCHÄTZE Rinderhackfleisch",
+          "price": 4.59,
+          "pk": 500.0,
+          "label": "500-g-Packg."
+        },
+        "pute": {
+          "product": "GUTFRIED Hähnchen- oder Putenbrust",
+          "price": 1.79,
+          "pk": 100.0,
+          "label": "100-g-Packg."
+        },
+        "schwein": {
+          "product": "K-WERTSCHÄTZE Schweineschnitzel",
+          "price": 0.79,
+          "pk": 100.0,
+          "label": "100 g"
         },
         "haehnchen": {
-          "product": "K-PURLAND Hähnchenbrustfilet- Teilstücke",
-          "price": 5.19,
-          "pk": 600.0,
-          "label": "600-g-Packg."
+          "product": "K-WERTSCHÄTZE Hähnchenbrustfilet Teilstücke",
+          "price": 1.29,
+          "pk": 100.0,
+          "label": "100 g"
         },
-        "lachs": {
-          "product": "K-BLUE BAY Norweg. Lachsfilet mit Haut",
-          "price": 4.79,
-          "pk": 300.0,
-          "label": "300-g-Packg."
+        "hack": {
+          "product": "K-WERTSCHÄTZE Hackfleisch gemischt von Schwein und Rind",
+          "price": 0.99,
+          "pk": 100.0,
+          "label": "100 g"
+        },
+        "butter": {
+          "product": "MEGGLE Butter oder Streichzart",
+          "price": 0.99,
+          "pk": 250.0,
+          "label": "250-g-Packg."
         },
         "quark": {
-          "product": "LUTSCHY WYBOR Quark",
-          "price": 1.29,
-          "pk": 250.0,
-          "label": "250-g-Becher"
-        },
-        "parmesan": {
-          "product": "K-GOLD EDITION Grana Padano DOP",
-          "price": 3.49,
+          "product": "MILU Speisequark 20 % Fett i. Tr.",
+          "price": 0.59,
           "pk": 200.0,
           "label": "200-g-Packg."
         },
-        "gouda": {
-          "product": "FERDI FUCHS Cheese-Sticks/Gouda-Scheiben",
-          "price": 1.29,
-          "pk": 80.0,
-          "label": "80-g-Packg."
+        "sahne": {
+          "product": "GLÜCKSKLEE Sprüh-Sahne Finesse",
+          "price": 1.99,
+          "pk": 250.0,
+          "label": "250-ml-Dose"
+        },
+        "parmesan": {
+          "product": "K-GOLD EDITION Grana Padano DOP, gerieben",
+          "price": 2.79,
+          "pk": 150.0,
+          "label": "150-g-Packg."
         },
         "frischkaese": {
-          "product": "QUÄSE Körniger Frischkäse",
-          "price": 1.39,
-          "pk": 200.0,
-          "label": "200-g-Becher"
-        },
-        "gnocchi": {
-          "product": "BÜRGER Gnocchi oder Ravioli",
+          "product": "SOIGNON Ziegen-Frischkäse Natur",
           "price": 1.99,
-          "pk": 500.0,
-          "label": "300 - 500-g-Packg."
+          "pk": 150.0,
+          "label": "150-g-Becher"
         },
         "thunfisch": {
-          "product": "DEUTSCHE SEE Thunfisch",
-          "price": 1.99,
-          "pk": 160.0,
-          "label": "115 - 185- oder 2 x 80-g-Dose"
+          "product": "ALAKRANA Thunfisch",
+          "price": 5.99,
+          "pk": 250.0,
+          "label": "250-g-Packg."
         },
-        "erbsen": {
-          "product": "BONDUELLE Goldmais oder Erbsen & Möhrchen",
-          "price": 6.99,
-          "pk": 200.0,
-          "label": "9 x 150 - 200-g-Dose"
+        "soja": {
+          "product": "KIKKOMAN Sojasauce",
+          "price": 4.99,
+          "pk": 500.0,
+          "label": "500-ml-Fl."
         },
-        "karotten": {
-          "product": "Dtsch. Möhren",
-          "price": 1.11,
-          "pk": 2000.0,
-          "label": "2-kg-Beutel"
+        "champignons": {
+          "product": "Gegrillte Champignons mit Frischkäse",
+          "price": 1.49,
+          "pk": 100.0,
+          "label": "100 g"
         }
       }
     },
     "rewe": {
       "name": "Rewe",
-      "validFrom": "2026-12-07",
-      "validTo": "2026-12-12",
+      "validFrom": "2026-12-14",
+      "validTo": "2026-12-19",
       "status": "fehlt",
       "source": "https://www.rewe.de/angebote",
       "items": {},
@@ -266,8 +212,8 @@
     },
     "edeka": {
       "name": "Edeka",
-      "validFrom": "2026-12-07",
-      "validTo": "2026-12-12",
+      "validFrom": "2026-12-14",
+      "validTo": "2026-12-19",
       "status": "fehlt",
       "source": "https://www.edeka.de/eh/marktangebote.jsp",
       "items": {},
