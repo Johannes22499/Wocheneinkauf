@@ -1,6 +1,6 @@
 {
-  "kw": "2026-KW50",
-  "stand": "2026-12-13",
+  "kw": "2026-KW51",
+  "stand": "2026-12-17",
   "ort": "Münster (48145)",
   "hinweis": "pk = Packungsgröße in der Einheit der Zutat aus dem Planer (g, ml, Stk, Zehe, Bund). Nur Angebote, die zu Planer-Zutaten passen. Automatisch erzeugt (scraper/main.py), ohne LLM. Fehlende Märkte (lidl, penny, netto, rewe, edeka) nutzen Schätzpreise.",
   "stores": {
@@ -11,15 +11,9 @@
       "status": "ok",
       "source": "https://www.aldi-nord.de/angebote.html",
       "items": {
-        "kartoffeln": {
-          "product": "Speisekartoffeln",
-          "price": 2.99,
-          "pk": 5000.0,
-          "label": "5-kg-Netz"
-        },
         "butter": {
           "product": "MEGGLE Feine Butter",
-          "price": 1.39,
+          "price": 0.99,
           "pk": 250.0,
           "label": "250-g-Packung"
         },
@@ -59,11 +53,23 @@
           "pk": 500.0,
           "label": "500-ml-Flasche"
         },
+        "kartoffeln": {
+          "product": "Raclette-Kartoffeln",
+          "price": 1.39,
+          "pk": 1500.0,
+          "label": "1,5-kg-Beutel"
+        },
         "spinat": {
           "product": "BIO Spinat",
           "price": 1.11,
           "pk": 125.0,
           "label": "125-g-Packung"
+        },
+        "gurke": {
+          "product": "Gurke",
+          "price": 0.69,
+          "pk": 1.0,
+          "label": "Stück"
         }
       }
     },
@@ -175,16 +181,16 @@
           "label": "150-g-Packg."
         },
         "frischkaese": {
-          "product": "SOIGNON Ziegen-Frischkäse Natur",
-          "price": 1.99,
-          "pk": 150.0,
-          "label": "150-g-Becher"
+          "product": "MILRAM Körniger Frischkäse",
+          "price": 1.0,
+          "pk": 200.0,
+          "label": "200-g-Packg."
         },
         "thunfisch": {
-          "product": "ALAKRANA Thunfisch",
-          "price": 5.99,
-          "pk": 250.0,
-          "label": "250-g-Packg."
+          "product": "SAUPIQUET Thunfisch",
+          "price": 2.0,
+          "pk": 185.0,
+          "label": "185-g-Dose"
         },
         "soja": {
           "product": "KIKKOMAN Sojasauce",
@@ -197,6 +203,18 @@
           "price": 1.49,
           "pk": 100.0,
           "label": "100 g"
+        },
+        "mozzarella": {
+          "product": "GALBANI Mozzarella Classic",
+          "price": 1.0,
+          "pk": 225.0,
+          "label": "225-g-Packg."
+        },
+        "feta": {
+          "product": "SALAKIS Schafskäse oder Feta",
+          "price": 1.99,
+          "pk": 180.0,
+          "label": "150 - 180-g-Packg."
         }
       }
     },
